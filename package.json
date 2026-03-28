@@ -1,0 +1,29 @@
+{
+  "name": "murmlo-embed",
+  "version": "1.0.0",
+  "description": "Murmlo comments button — add a discussion link to any website with one line of HTML",
+  "main": "embed.js",
+  "files": [
+    "embed.js"
+  ],
+  "keywords": [
+    "murmlo",
+    "comments",
+    "discussion",
+    "widget",
+    "embed",
+    "commenting",
+    "forum",
+    "threaded-comments"
+  ],
+  "author": "Murmlo <support@murmlo.com> (https://murmlo.com)",
+  "license": "MIT",
+  "homepage": "https://murmlo.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Smyczek/murmlo-embed"
+  },
+  "bugs": {
+    "url": "https://github.com/Smyczek/murmlo-embed/issues"
+  }
+}
